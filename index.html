@@ -1,0 +1,2859 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Red Buffalo House – Eat. Drink. Sleep. | Luxury Kenya</title>
+    <meta name="description" content="Experience comfort, nature & exceptional hospitality at Red Buffalo House. Luxury accommodation, fine dining, events & conferences in Kenya." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <style>
+        /* ===== CSS Variables – Red & White Theme ===== */
+        :root {
+            --primary: #9B1D20;      /* Deep red */
+            --primary-light: #C42E32;
+            --gold: #D4A373;          /* Warm accent (gold) to complement red */
+            --gold-light: #E6C19A;
+            --ivory: #FAF8F3;
+            --charcoal: #1A1A1A;
+            --terracotta: #C8795A;
+            --warm-brown: #8B6B4A;
+            --olive: #6B7B4A;
+            --soft-beige: #F5F0E8;
+            --white: #ffffff;
+            --black: #0a0a0a;
+            --glass-bg: rgba(255, 255, 255, 0.08);
+            --glass-border: rgba(255, 255, 255, 0.15);
+            --shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
+            --shadow-sm: 0 8px 30px rgba(0, 0, 0, 0.08);
+            --radius: 20px;
+            --radius-sm: 12px;
+            --transition: 0.5s cubic-bezier(0.23, 1, 0.32, 1);
+            --font-heading: 'Cormorant Garamond', serif;
+            --font-body: 'Inter', sans-serif;
+            --font-btn: 'Poppins', sans-serif;
+            --max-width: 1280px;
+            --section-padding: 100px 0;
+        }
+
+        /* Dark Mode (adjusted for red theme) */
+        [data-theme="dark"] {
+            --ivory: #1a1a1a;
+            --soft-beige: #242424;
+            --white: #1e1e1e;
+            --charcoal: #f0f0f0;
+            --glass-bg: rgba(255, 255, 255, 0.05);
+            --glass-border: rgba(255, 255, 255, 0.08);
+            --shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+            --shadow-sm: 0 8px 30px rgba(0, 0, 0, 0.3);
+            --black: #f5f5f5;
+        }
+
+        /* ===== Reset & Base ===== */
+        *,
+        *::before,
+        *::after {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        body {
+            font-family: var(--font-body);
+            background: var(--ivory);
+            color: var(--charcoal);
+            line-height: 1.7;
+            overflow-x: hidden;
+            transition: background 0.4s, color 0.4s;
+        }
+
+        img {
+            max-width: 100%;
+            display: block;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        .container {
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        .section-label {
+            font-family: var(--font-btn);
+            font-size: 0.8rem;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: var(--primary);
+            font-weight: 600;
+            display: inline-block;
+            margin-bottom: 12px;
+        }
+
+        .section-title {
+            font-family: var(--font-heading);
+            font-size: clamp(2.2rem, 5vw, 3.8rem);
+            font-weight: 600;
+            line-height: 1.1;
+            margin-bottom: 20px;
+            color: var(--charcoal);
+        }
+
+        .section-title span {
+            color: var(--primary);
+        }
+
+        .section-subtitle {
+            font-size: 1.1rem;
+            color: var(--warm-brown);
+            max-width: 640px;
+            line-height: 1.8;
+            font-weight: 300;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .section-header .section-subtitle {
+            margin: 0 auto;
+        }
+
+        /* ===== Buttons ===== */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            font-family: var(--font-btn);
+            font-weight: 500;
+            padding: 14px 34px;
+            border-radius: 50px;
+            border: none;
+            cursor: pointer;
+            transition: all var(--transition);
+            font-size: 0.95rem;
+            text-align: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .btn-primary {
+            background: var(--primary);
+            color: var(--white);
+        }
+        .btn-primary:hover {
+            background: var(--primary-light);
+            transform: translateY(-2px);
+            box-shadow: 0 12px 35px rgba(155, 29, 32, 0.35);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: var(--white);
+            border: 2px solid rgba(255, 255, 255, 0.4);
+        }
+        .btn-secondary:hover {
+            background: var(--white);
+            color: var(--primary);
+            border-color: var(--white);
+            transform: translateY(-2px);
+        }
+
+        .btn-outline {
+            background: transparent;
+            color: var(--primary);
+            border: 2px solid var(--primary);
+        }
+        .btn-outline:hover {
+            background: var(--primary);
+            color: var(--white);
+            transform: translateY(-2px);
+            box-shadow: 0 12px 35px rgba(155, 29, 32, 0.25);
+        }
+
+        .btn-gold-outline {
+            background: transparent;
+            color: var(--gold);
+            border: 2px solid var(--gold);
+        }
+        .btn-gold-outline:hover {
+            background: var(--gold);
+            color: var(--white);
+            transform: translateY(-2px);
+            box-shadow: 0 12px 35px rgba(212, 163, 115, 0.3);
+        }
+
+        .btn-dark {
+            background: var(--charcoal);
+            color: var(--ivory);
+        }
+        .btn-dark:hover {
+            background: var(--primary);
+            transform: translateY(-2px);
+            box-shadow: 0 12px 35px rgba(155, 29, 32, 0.3);
+        }
+
+        .btn-sm {
+            padding: 10px 24px;
+            font-size: 0.85rem;
+        }
+
+        /* ===== Scrollbar ===== */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: var(--ivory);
+        }
+        ::-webkit-scrollbar-thumb {
+            background: var(--primary);
+            border-radius: 10px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: var(--primary-light);
+        }
+
+        /* ===== Loading Screen ===== */
+        #loader {
+            position: fixed;
+            inset: 0;
+            z-index: 99999;
+            background: var(--ivory);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            gap: 24px;
+            transition: opacity 0.8s, visibility 0.8s;
+        }
+        #loader.hidden {
+            opacity: 0;
+            visibility: hidden;
+            pointer-events: none;
+        }
+        .loader-spinner {
+            width: 50px;
+            height: 50px;
+            border: 3px solid var(--soft-beige);
+            border-top-color: var(--primary);
+            border-radius: 50%;
+            animation: spin 0.9s linear infinite;
+        }
+        @keyframes spin {
+            to {
+                transform: rotate(360deg);
+            }
+        }
+        .loader-text {
+            font-family: var(--font-heading);
+            font-size: 1.2rem;
+            letter-spacing: 6px;
+            color: var(--primary);
+            text-transform: uppercase;
+        }
+
+        /* ===== Navigation ===== */
+        .navbar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            padding: 18px 0;
+            transition: all var(--transition);
+            background: transparent;
+        }
+        .navbar.scrolled {
+            background: rgba(250, 248, 243, 0.92);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            box-shadow: 0 2px 40px rgba(0, 0, 0, 0.06);
+            padding: 12px 0;
+        }
+        [data-theme="dark"] .navbar.scrolled {
+            background: rgba(26, 26, 26, 0.92);
+        }
+
+        .navbar .container {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .nav-logo {
+            display: flex;
+            align-items: baseline;
+            gap: 4px;
+            font-family: var(--font-heading);
+            font-size: 1.6rem;
+            font-weight: 600;
+            color: var(--white);
+            transition: color 0.3s;
+            letter-spacing: 1px;
+            line-height: 1.2;
+        }
+        .navbar.scrolled .nav-logo {
+            color: var(--primary);
+        }
+        [data-theme="dark"] .navbar.scrolled .nav-logo {
+            color: var(--white);
+        }
+        .nav-logo .house {
+            font-weight: 300;
+        }
+        .nav-logo .tagline {
+            font-size: 0.6rem;
+            font-family: var(--font-btn);
+            letter-spacing: 2px;
+            font-weight: 400;
+            color: var(--gold);
+            margin-left: 6px;
+            text-transform: uppercase;
+        }
+        .navbar.scrolled .nav-logo .tagline {
+            color: var(--primary);
+        }
+        [data-theme="dark"] .navbar.scrolled .nav-logo .tagline {
+            color: var(--gold);
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 32px;
+        }
+        .nav-links a {
+            font-size: 0.85rem;
+            font-weight: 500;
+            color: rgba(255, 255, 255, 0.8);
+            transition: color 0.3s;
+            position: relative;
+            letter-spacing: 0.5px;
+        }
+        .navbar.scrolled .nav-links a {
+            color: var(--charcoal);
+        }
+        [data-theme="dark"] .navbar.scrolled .nav-links a {
+            color: rgba(255, 255, 255, 0.8);
+        }
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--primary);
+            transition: width 0.3s;
+        }
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+        .nav-links a:hover {
+            color: var(--primary);
+        }
+
+        .nav-cta .btn {
+            padding: 10px 28px;
+            font-size: 0.85rem;
+        }
+
+        .nav-toggle {
+            display: none;
+            flex-direction: column;
+            gap: 5px;
+            cursor: pointer;
+            padding: 4px;
+            background: none;
+            border: none;
+        }
+        .nav-toggle span {
+            display: block;
+            width: 28px;
+            height: 2px;
+            background: var(--white);
+            transition: all 0.3s;
+            border-radius: 2px;
+        }
+        .navbar.scrolled .nav-toggle span {
+            background: var(--charcoal);
+        }
+        [data-theme="dark"] .navbar.scrolled .nav-toggle span {
+            background: var(--white);
+        }
+        .nav-toggle.active span:nth-child(1) {
+            transform: rotate(45deg) translate(5px, 5px);
+        }
+        .nav-toggle.active span:nth-child(2) {
+            opacity: 0;
+        }
+        .nav-toggle.active span:nth-child(3) {
+            transform: rotate(-45deg) translate(5px, -5px);
+        }
+
+        /* ===== Theme Toggle ===== */
+        .theme-toggle {
+            background: none;
+            border: none;
+            color: rgba(255, 255, 255, 0.8);
+            font-size: 1.2rem;
+            cursor: pointer;
+            transition: color 0.3s;
+            padding: 4px;
+        }
+        .navbar.scrolled .theme-toggle {
+            color: var(--charcoal);
+        }
+        [data-theme="dark"] .navbar.scrolled .theme-toggle {
+            color: rgba(255, 255, 255, 0.8);
+        }
+        .theme-toggle:hover {
+            color: var(--primary);
+        }
+
+        /* ===== Hero ===== */
+        .hero {
+            position: relative;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+            background: var(--primary);
+        }
+        .hero-video {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            z-index: 0;
+        }
+        .hero-overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(135deg, rgba(155, 29, 32, 0.75) 0%, rgba(0, 0, 0, 0.4) 100%);
+            z-index: 1;
+        }
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            text-align: center;
+            max-width: 900px;
+            padding: 0 24px;
+            animation: fadeUp 1.2s ease forwards;
+        }
+        @keyframes fadeUp {
+            from {
+                opacity: 0;
+                transform: translateY(40px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        .hero-badge {
+            display: inline-block;
+            font-family: var(--font-btn);
+            font-size: 0.75rem;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            color: var(--gold);
+            background: rgba(212, 163, 115, 0.15);
+            padding: 8px 24px;
+            border-radius: 50px;
+            border: 1px solid rgba(212, 163, 115, 0.2);
+            margin-bottom: 28px;
+            backdrop-filter: blur(10px);
+        }
+        .hero h1 {
+            font-family: var(--font-heading);
+            font-size: clamp(2.6rem, 8vw, 5.5rem);
+            font-weight: 600;
+            color: var(--white);
+            line-height: 1.05;
+            margin-bottom: 20px;
+            text-shadow: 0 4px 40px rgba(0, 0, 0, 0.2);
+        }
+        .hero h1 span {
+            color: var(--gold);
+        }
+        .hero p {
+            font-size: clamp(1rem, 1.5vw, 1.3rem);
+            color: rgba(255, 255, 255, 0.85);
+            max-width: 600px;
+            margin: 0 auto 36px;
+            font-weight: 300;
+            letter-spacing: 0.5px;
+            line-height: 1.8;
+        }
+        .hero-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 16px;
+            justify-content: center;
+        }
+
+        /* Floating Booking Widget */
+        .floating-booking {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            z-index: 999;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            align-items: flex-end;
+        }
+        .floating-booking .btn {
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.2);
+            border-radius: 50px;
+            padding: 14px 28px;
+            font-size: 0.9rem;
+            background: var(--primary);
+            color: var(--white);
+            border: none;
+            animation: floatPulse 3s ease-in-out infinite;
+        }
+        .floating-booking .btn:hover {
+            transform: scale(1.05);
+            box-shadow: 0 12px 40px rgba(155, 29, 32, 0.4);
+        }
+        @keyframes floatPulse {
+            0%,
+            100% {
+                transform: translateY(0);
+            }
+            50% {
+                transform: translateY(-6px);
+            }
+        }
+        .floating-booking .btn i {
+            margin-right: 8px;
+        }
+
+        /* Scroll indicator */
+        .scroll-indicator {
+            position: absolute;
+            bottom: 40px;
+            left: 50%;
+            transform: translateX(-50%);
+            z-index: 2;
+            color: rgba(255, 255, 255, 0.4);
+            font-size: 1.4rem;
+            animation: bounceDown 2s infinite;
+            cursor: pointer;
+        }
+        @keyframes bounceDown {
+            0%,
+            100% {
+                transform: translateX(-50%) translateY(0);
+            }
+            50% {
+                transform: translateX(-50%) translateY(10px);
+            }
+        }
+
+        /* ===== Section Common ===== */
+        section {
+            padding: var(--section-padding);
+        }
+
+        /* ===== Accommodation ===== */
+        .accommodation {
+            background: var(--ivory);
+        }
+        .room-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+            gap: 40px;
+        }
+        .room-card {
+            background: var(--white);
+            border-radius: var(--radius);
+            overflow: hidden;
+            box-shadow: var(--shadow-sm);
+            transition: all var(--transition);
+            position: relative;
+        }
+        .room-card:hover {
+            transform: translateY(-12px);
+            box-shadow: var(--shadow);
+        }
+        .room-card-image {
+            position: relative;
+            height: 280px;
+            overflow: hidden;
+            background: var(--soft-beige);
+        }
+        .room-card-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.8s;
+        }
+        .room-card:hover .room-card-image img {
+            transform: scale(1.05);
+        }
+        .room-card-badge {
+            position: absolute;
+            top: 16px;
+            right: 16px;
+            background: var(--primary);
+            color: var(--white);
+            font-size: 0.7rem;
+            font-weight: 600;
+            padding: 6px 16px;
+            border-radius: 50px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        .room-card-body {
+            padding: 30px 28px;
+        }
+        .room-card-body h3 {
+            font-family: var(--font-heading);
+            font-size: 1.6rem;
+            font-weight: 600;
+            margin-bottom: 8px;
+            color: var(--charcoal);
+        }
+        .room-card-body .room-meta {
+            display: flex;
+            gap: 20px;
+            font-size: 0.85rem;
+            color: var(--warm-brown);
+            margin-bottom: 14px;
+            flex-wrap: wrap;
+        }
+        .room-card-body .room-meta i {
+            margin-right: 6px;
+            color: var(--primary);
+        }
+        .room-card-body p {
+            color: var(--warm-brown);
+            font-size: 0.95rem;
+            line-height: 1.7;
+            margin-bottom: 18px;
+        }
+        .room-card-body .room-amenities {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px 16px;
+            margin-bottom: 20px;
+        }
+        .room-card-body .room-amenities span {
+            font-size: 0.8rem;
+            color: var(--warm-brown);
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+        .room-card-body .room-amenities i {
+            color: var(--primary);
+            font-size: 0.7rem;
+        }
+        .room-card-body .btn {
+            width: 100%;
+            justify-content: center;
+        }
+        .room-card .virtual-tour {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 0.8rem;
+            color: var(--primary);
+            margin-top: 12px;
+            cursor: pointer;
+            transition: color 0.3s;
+            border: none;
+            background: none;
+            font-family: var(--font-body);
+        }
+        .room-card .virtual-tour:hover {
+            color: var(--primary-light);
+        }
+
+        /* ===== Restaurant ===== */
+        .restaurant {
+            background: var(--soft-beige);
+        }
+        .restaurant-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+        .restaurant-image {
+            border-radius: var(--radius);
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            position: relative;
+        }
+        .restaurant-image img {
+            width: 100%;
+            height: 450px;
+            object-fit: cover;
+        }
+        .restaurant-image .play-btn {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            background: rgba(155, 29, 32, 0.9);
+            color: var(--white);
+            border: none;
+            font-size: 2rem;
+            cursor: pointer;
+            transition: all 0.3s;
+            backdrop-filter: blur(10px);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .restaurant-image .play-btn:hover {
+            transform: translate(-50%, -50%) scale(1.1);
+            background: var(--primary);
+        }
+        .restaurant-info h2 {
+            font-family: var(--font-heading);
+            font-size: clamp(2rem, 4vw, 3.2rem);
+            font-weight: 600;
+            margin-bottom: 16px;
+            color: var(--charcoal);
+        }
+        .restaurant-info h2 span {
+            color: var(--primary);
+        }
+        .restaurant-info p {
+            color: var(--warm-brown);
+            font-size: 1.05rem;
+            line-height: 1.9;
+            margin-bottom: 24px;
+        }
+        .restaurant-specials {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 16px;
+            margin-bottom: 28px;
+        }
+        .restaurant-specials .special-item {
+            background: var(--white);
+            padding: 16px 20px;
+            border-radius: var(--radius-sm);
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            box-shadow: var(--shadow-sm);
+            transition: all 0.3s;
+        }
+        .restaurant-specials .special-item:hover {
+            transform: translateY(-4px);
+            box-shadow: var(--shadow);
+        }
+        .restaurant-specials .special-item i {
+            font-size: 1.6rem;
+            color: var(--primary);
+        }
+        .restaurant-specials .special-item div {
+            font-size: 0.85rem;
+        }
+        .restaurant-specials .special-item div strong {
+            display: block;
+            font-weight: 600;
+            color: var(--charcoal);
+        }
+
+        .restaurant-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 14px;
+        }
+
+        /* ===== Events ===== */
+        .events {
+            background: var(--ivory);
+        }
+        .events-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        .event-card {
+            background: var(--white);
+            border-radius: var(--radius);
+            overflow: hidden;
+            box-shadow: var(--shadow-sm);
+            transition: all var(--transition);
+            position: relative;
+        }
+        .event-card:hover {
+            transform: translateY(-8px);
+            box-shadow: var(--shadow);
+        }
+        .event-card-image {
+            height: 220px;
+            overflow: hidden;
+        }
+        .event-card-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.6s;
+        }
+        .event-card:hover .event-card-image img {
+            transform: scale(1.06);
+        }
+        .event-card-body {
+            padding: 28px 24px;
+        }
+        .event-card-body h3 {
+            font-family: var(--font-heading);
+            font-size: 1.4rem;
+            font-weight: 600;
+            margin-bottom: 6px;
+            color: var(--charcoal);
+        }
+        .event-card-body .event-meta {
+            font-size: 0.85rem;
+            color: var(--warm-brown);
+            margin-bottom: 12px;
+        }
+        .event-card-body .event-meta i {
+            margin-right: 6px;
+            color: var(--primary);
+        }
+        .event-card-body p {
+            color: var(--warm-brown);
+            font-size: 0.95rem;
+            line-height: 1.7;
+            margin-bottom: 16px;
+        }
+        .event-card-body .capacity {
+            display: inline-block;
+            background: var(--soft-beige);
+            padding: 4px 16px;
+            border-radius: 50px;
+            font-size: 0.8rem;
+            color: var(--warm-brown);
+        }
+
+        /* ===== Experiences ===== */
+        .experiences {
+            background: var(--soft-beige);
+        }
+        .exp-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 30px;
+        }
+        .exp-card {
+            text-align: center;
+            padding: 40px 28px;
+            background: var(--white);
+            border-radius: var(--radius);
+            box-shadow: var(--shadow-sm);
+            transition: all var(--transition);
+            border: 1px solid transparent;
+        }
+        .exp-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow);
+            border-color: var(--primary);
+        }
+        .exp-card .exp-icon {
+            width: 72px;
+            height: 72px;
+            border-radius: 50%;
+            background: rgba(155, 29, 32, 0.08);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+            font-size: 2rem;
+            color: var(--primary);
+            transition: all 0.3s;
+        }
+        .exp-card:hover .exp-icon {
+            background: var(--primary);
+            color: var(--white);
+            transform: rotate(-8deg);
+        }
+        .exp-card h3 {
+            font-family: var(--font-heading);
+            font-size: 1.3rem;
+            font-weight: 600;
+            margin-bottom: 8px;
+            color: var(--charcoal);
+        }
+        .exp-card p {
+            color: var(--warm-brown);
+            font-size: 0.95rem;
+            line-height: 1.7;
+        }
+
+        /* ===== Gallery ===== */
+        .gallery {
+            background: var(--ivory);
+        }
+        .gallery-filters {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            justify-content: center;
+            margin-bottom: 40px;
+        }
+        .gallery-filters button {
+            padding: 8px 24px;
+            border-radius: 50px;
+            border: 1px solid var(--soft-beige);
+            background: transparent;
+            font-family: var(--font-body);
+            font-size: 0.85rem;
+            cursor: pointer;
+            transition: all 0.3s;
+            color: var(--warm-brown);
+        }
+        .gallery-filters button.active,
+        .gallery-filters button:hover {
+            background: var(--primary);
+            color: var(--white);
+            border-color: var(--primary);
+        }
+        .gallery-masonry {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+            gap: 18px;
+            grid-auto-flow: dense;
+        }
+        .gallery-masonry .gallery-item {
+            border-radius: var(--radius-sm);
+            overflow: hidden;
+            position: relative;
+            cursor: pointer;
+            aspect-ratio: 1;
+            background: var(--soft-beige);
+        }
+        .gallery-masonry .gallery-item:nth-child(3n+1) {
+            grid-row: span 2;
+            aspect-ratio: auto;
+        }
+        .gallery-masonry .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.6s;
+        }
+        .gallery-masonry .gallery-item:hover img {
+            transform: scale(1.06);
+        }
+        .gallery-masonry .gallery-item .gallery-overlay {
+            position: absolute;
+            inset: 0;
+            background: rgba(155, 29, 32, 0.5);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            transition: opacity 0.4s;
+            backdrop-filter: blur(4px);
+        }
+        .gallery-masonry .gallery-item:hover .gallery-overlay {
+            opacity: 1;
+        }
+        .gallery-masonry .gallery-item .gallery-overlay i {
+            color: var(--white);
+            font-size: 2.4rem;
+            transform: scale(0.8);
+            transition: transform 0.4s;
+        }
+        .gallery-masonry .gallery-item:hover .gallery-overlay i {
+            transform: scale(1);
+        }
+
+        /* ===== Reviews ===== */
+        .reviews {
+            background: var(--soft-beige);
+        }
+        .reviews-header {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 40px;
+        }
+        .reviews-header .rating-badge {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            background: var(--white);
+            padding: 16px 28px;
+            border-radius: var(--radius-sm);
+            box-shadow: var(--shadow-sm);
+        }
+        .reviews-header .rating-badge .rating-number {
+            font-family: var(--font-heading);
+            font-size: 2.4rem;
+            font-weight: 600;
+            color: var(--primary);
+        }
+        .reviews-header .rating-badge .rating-stars {
+            color: var(--gold);
+            font-size: 1.2rem;
+            letter-spacing: 2px;
+        }
+        .reviews-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+        .review-card {
+            background: var(--white);
+            padding: 28px;
+            border-radius: var(--radius);
+            box-shadow: var(--shadow-sm);
+            transition: all var(--transition);
+        }
+        .review-card:hover {
+            transform: translateY(-6px);
+            box-shadow: var(--shadow);
+        }
+        .review-card .review-stars {
+            color: var(--gold);
+            margin-bottom: 10px;
+            font-size: 1rem;
+        }
+        .review-card blockquote {
+            font-size: 0.95rem;
+            line-height: 1.7;
+            color: var(--charcoal);
+            font-style: italic;
+            margin-bottom: 14px;
+        }
+        .review-card .review-author {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        .review-card .review-author img {
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+        .review-card .review-author .name {
+            font-weight: 600;
+            font-size: 0.9rem;
+            color: var(--charcoal);
+        }
+        .review-card .review-author .source {
+            font-size: 0.75rem;
+            color: var(--warm-brown);
+        }
+
+        /* ===== Why Choose ===== */
+        .why-choose {
+            background: var(--ivory);
+        }
+        .why-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 28px;
+        }
+        .why-item {
+            text-align: center;
+            padding: 28px 16px;
+            background: var(--white);
+            border-radius: var(--radius-sm);
+            box-shadow: var(--shadow-sm);
+            transition: all 0.3s;
+            border-bottom: 3px solid transparent;
+        }
+        .why-item:hover {
+            transform: translateY(-6px);
+            border-bottom-color: var(--primary);
+            box-shadow: var(--shadow);
+        }
+        .why-item i {
+            font-size: 2.2rem;
+            color: var(--primary);
+            margin-bottom: 12px;
+        }
+        .why-item h4 {
+            font-weight: 600;
+            font-size: 0.95rem;
+            color: var(--charcoal);
+        }
+
+        /* ===== Booking Engine ===== */
+        .booking-engine {
+            background: var(--primary);
+            color: var(--white);
+            padding: 80px 0;
+        }
+        .booking-engine .section-title {
+            color: var(--white);
+        }
+        .booking-engine .section-subtitle {
+            color: rgba(255, 255, 255, 0.7);
+        }
+        .booking-form {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(20px);
+            border-radius: var(--radius);
+            padding: 40px;
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .booking-form .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+        .booking-form .form-group {
+            margin-bottom: 18px;
+        }
+        .booking-form label {
+            display: block;
+            font-size: 0.8rem;
+            font-weight: 500;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: rgba(255, 255, 255, 0.6);
+            margin-bottom: 6px;
+        }
+        .booking-form input,
+        .booking-form select {
+            width: 100%;
+            padding: 14px 18px;
+            border-radius: var(--radius-sm);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            background: rgba(255, 255, 255, 0.06);
+            color: var(--white);
+            font-family: var(--font-body);
+            font-size: 0.95rem;
+            transition: all 0.3s;
+            outline: none;
+        }
+        .booking-form input:focus,
+        .booking-form select:focus {
+            border-color: var(--gold);
+            background: rgba(255, 255, 255, 0.1);
+        }
+        .booking-form input::placeholder {
+            color: rgba(255, 255, 255, 0.3);
+        }
+        .booking-form select option {
+            color: var(--charcoal);
+        }
+        .booking-form .btn {
+            width: 100%;
+            justify-content: center;
+            margin-top: 6px;
+        }
+
+        /* ===== Restaurant Reservation ===== */
+        .reservation {
+            background: var(--soft-beige);
+        }
+        .reservation-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            align-items: start;
+        }
+        .reservation-form {
+            background: var(--white);
+            padding: 40px;
+            border-radius: var(--radius);
+            box-shadow: var(--shadow-sm);
+        }
+        .reservation-form .form-group {
+            margin-bottom: 18px;
+        }
+        .reservation-form label {
+            display: block;
+            font-size: 0.8rem;
+            font-weight: 500;
+            color: var(--warm-brown);
+            margin-bottom: 4px;
+        }
+        .reservation-form input,
+        .reservation-form select,
+        .reservation-form textarea {
+            width: 100%;
+            padding: 12px 16px;
+            border-radius: var(--radius-sm);
+            border: 1px solid var(--soft-beige);
+            font-family: var(--font-body);
+            font-size: 0.95rem;
+            transition: all 0.3s;
+            background: var(--ivory);
+            color: var(--charcoal);
+            outline: none;
+        }
+        .reservation-form input:focus,
+        .reservation-form select:focus,
+        .reservation-form textarea:focus {
+            border-color: var(--primary);
+            box-shadow: 0 0 0 3px rgba(155, 29, 32, 0.15);
+        }
+        .reservation-form textarea {
+            height: 100px;
+            resize: vertical;
+        }
+        .reservation-info {
+            padding: 20px 0;
+        }
+        .reservation-info h3 {
+            font-family: var(--font-heading);
+            font-size: 2rem;
+            font-weight: 600;
+            margin-bottom: 16px;
+            color: var(--charcoal);
+        }
+        .reservation-info ul {
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+        }
+        .reservation-info ul li {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            font-size: 0.95rem;
+            color: var(--warm-brown);
+        }
+        .reservation-info ul li i {
+            color: var(--primary);
+            font-size: 1.2rem;
+            width: 28px;
+            text-align: center;
+        }
+
+        /* ===== Conference ===== */
+        .conference {
+            background: var(--ivory);
+        }
+        .conf-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        .conf-card {
+            background: var(--white);
+            padding: 32px 28px;
+            border-radius: var(--radius);
+            box-shadow: var(--shadow-sm);
+            transition: all var(--transition);
+            text-align: center;
+        }
+        .conf-card:hover {
+            transform: translateY(-8px);
+            box-shadow: var(--shadow);
+        }
+        .conf-card i {
+            font-size: 2.8rem;
+            color: var(--primary);
+            margin-bottom: 16px;
+        }
+        .conf-card h3 {
+            font-family: var(--font-heading);
+            font-size: 1.3rem;
+            font-weight: 600;
+            margin-bottom: 8px;
+            color: var(--charcoal);
+        }
+        .conf-card p {
+            color: var(--warm-brown);
+            font-size: 0.95rem;
+            line-height: 1.7;
+        }
+
+        /* ===== Blog ===== */
+        .blog {
+            background: var(--soft-beige);
+        }
+        .blog-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        .blog-card {
+            background: var(--white);
+            border-radius: var(--radius);
+            overflow: hidden;
+            box-shadow: var(--shadow-sm);
+            transition: all var(--transition);
+        }
+        .blog-card:hover {
+            transform: translateY(-8px);
+            box-shadow: var(--shadow);
+        }
+        .blog-card-image {
+            height: 200px;
+            overflow: hidden;
+        }
+        .blog-card-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.6s;
+        }
+        .blog-card:hover .blog-card-image img {
+            transform: scale(1.05);
+        }
+        .blog-card-body {
+            padding: 24px;
+        }
+        .blog-card-body .blog-meta {
+            font-size: 0.75rem;
+            color: var(--warm-brown);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 8px;
+        }
+        .blog-card-body h3 {
+            font-family: var(--font-heading);
+            font-size: 1.2rem;
+            font-weight: 600;
+            margin-bottom: 8px;
+            color: var(--charcoal);
+        }
+        .blog-card-body p {
+            color: var(--warm-brown);
+            font-size: 0.9rem;
+            line-height: 1.7;
+            margin-bottom: 14px;
+        }
+        .blog-card-body .btn {
+            font-size: 0.8rem;
+            padding: 8px 20px;
+        }
+
+        /* ===== FAQ ===== */
+        .faq {
+            background: var(--ivory);
+        }
+        .faq-list {
+            max-width: 800px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+        .faq-item {
+            background: var(--white);
+            border-radius: var(--radius-sm);
+            box-shadow: var(--shadow-sm);
+            overflow: hidden;
+            transition: all 0.3s;
+            border: 1px solid transparent;
+        }
+        .faq-item:hover {
+            border-color: var(--primary);
+        }
+        .faq-item .faq-question {
+            padding: 20px 24px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            cursor: pointer;
+            font-weight: 500;
+            color: var(--charcoal);
+            transition: all 0.3s;
+            background: none;
+            border: none;
+            width: 100%;
+            text-align: left;
+            font-family: var(--font-body);
+            font-size: 1rem;
+        }
+        .faq-item .faq-question:hover {
+            color: var(--primary);
+        }
+        .faq-item .faq-question i {
+            transition: transform 0.4s;
+            color: var(--primary);
+        }
+        .faq-item.active .faq-question i {
+            transform: rotate(180deg);
+        }
+        .faq-item .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.5s ease, padding 0.3s ease;
+            padding: 0 24px;
+            color: var(--warm-brown);
+            font-size: 0.95rem;
+            line-height: 1.8;
+        }
+        .faq-item.active .faq-answer {
+            max-height: 300px;
+            padding: 0 24px 24px;
+        }
+
+        /* ===== Contact ===== */
+        .contact {
+            background: var(--soft-beige);
+        }
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+        }
+        .contact-map {
+            border-radius: var(--radius);
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            height: 100%;
+            min-height: 400px;
+        }
+        .contact-map iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+            min-height: 400px;
+        }
+        .contact-details {
+            display: flex;
+            flex-direction: column;
+            gap: 24px;
+        }
+        .contact-details h3 {
+            font-family: var(--font-heading);
+            font-size: 2rem;
+            font-weight: 600;
+            color: var(--charcoal);
+        }
+        .contact-details .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            padding: 16px 20px;
+            background: var(--white);
+            border-radius: var(--radius-sm);
+            box-shadow: var(--shadow-sm);
+            transition: all 0.3s;
+        }
+        .contact-details .contact-item:hover {
+            transform: translateX(6px);
+            box-shadow: var(--shadow);
+        }
+        .contact-details .contact-item i {
+            font-size: 1.4rem;
+            color: var(--primary);
+            width: 40px;
+            text-align: center;
+        }
+        .contact-details .contact-item div {
+            font-size: 0.95rem;
+            color: var(--warm-brown);
+        }
+        .contact-details .contact-item div strong {
+            display: block;
+            color: var(--charcoal);
+            font-weight: 600;
+        }
+        .contact-form {
+            background: var(--white);
+            padding: 32px;
+            border-radius: var(--radius);
+            box-shadow: var(--shadow-sm);
+        }
+        .contact-form .form-group {
+            margin-bottom: 16px;
+        }
+        .contact-form label {
+            display: block;
+            font-size: 0.8rem;
+            font-weight: 500;
+            color: var(--warm-brown);
+            margin-bottom: 4px;
+        }
+        .contact-form input,
+        .contact-form textarea {
+            width: 100%;
+            padding: 12px 16px;
+            border-radius: var(--radius-sm);
+            border: 1px solid var(--soft-beige);
+            font-family: var(--font-body);
+            font-size: 0.95rem;
+            background: var(--ivory);
+            color: var(--charcoal);
+            outline: none;
+            transition: all 0.3s;
+        }
+        .contact-form input:focus,
+        .contact-form textarea:focus {
+            border-color: var(--primary);
+            box-shadow: 0 0 0 3px rgba(155, 29, 32, 0.1);
+        }
+        .contact-form textarea {
+            height: 120px;
+            resize: vertical;
+        }
+
+        /* ===== Footer ===== */
+        .footer {
+            background: var(--primary);
+            color: rgba(255, 255, 255, 0.7);
+            padding: 60px 0 30px;
+        }
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1.5fr;
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+        .footer-brand h3 {
+            font-family: var(--font-heading);
+            font-size: 2rem;
+            color: var(--white);
+            margin-bottom: 4px;
+        }
+        .footer-brand h3 span {
+            color: var(--gold);
+        }
+        .footer-brand .tagline {
+            font-family: var(--font-btn);
+            font-size: 0.7rem;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: var(--gold);
+            margin-bottom: 12px;
+            display: block;
+        }
+        .footer-brand p {
+            font-size: 0.95rem;
+            line-height: 1.8;
+            max-width: 300px;
+        }
+        .footer h4 {
+            color: var(--white);
+            font-weight: 600;
+            font-size: 1rem;
+            margin-bottom: 16px;
+            letter-spacing: 1px;
+        }
+        .footer ul li {
+            margin-bottom: 10px;
+        }
+        .footer ul li a {
+            font-size: 0.9rem;
+            transition: color 0.3s;
+        }
+        .footer ul li a:hover {
+            color: var(--gold);
+        }
+        .footer-social {
+            display: flex;
+            gap: 14px;
+            margin-top: 16px;
+        }
+        .footer-social a {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.3s;
+            color: rgba(255, 255, 255, 0.6);
+        }
+        .footer-social a:hover {
+            background: var(--gold);
+            border-color: var(--gold);
+            color: var(--white);
+            transform: translateY(-4px);
+        }
+        .footer-newsletter input {
+            padding: 12px 16px;
+            border-radius: var(--radius-sm);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            background: rgba(255, 255, 255, 0.05);
+            color: var(--white);
+            width: 100%;
+            font-family: var(--font-body);
+            font-size: 0.9rem;
+            outline: none;
+            transition: all 0.3s;
+        }
+        .footer-newsletter input:focus {
+            border-color: var(--gold);
+        }
+        .footer-newsletter input::placeholder {
+            color: rgba(255, 255, 255, 0.3);
+        }
+        .footer-newsletter .btn {
+            margin-top: 12px;
+            width: 100%;
+            justify-content: center;
+        }
+        .footer-bottom {
+            border-top: 1px solid rgba(255, 255, 255, 0.06);
+            padding-top: 24px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 0.85rem;
+        }
+        .footer-bottom a {
+            transition: color 0.3s;
+        }
+        .footer-bottom a:hover {
+            color: var(--gold);
+        }
+
+        /* ===== WhatsApp Float ===== */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 100px;
+            left: 30px;
+            z-index: 999;
+            width: 56px;
+            height: 56px;
+            border-radius: 50%;
+            background: #25D366;
+            color: var(--white);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            box-shadow: 0 8px 30px rgba(37, 211, 102, 0.3);
+            transition: all 0.3s;
+            animation: floatPulse 3s ease-in-out infinite;
+        }
+        .whatsapp-float:hover {
+            transform: scale(1.1);
+            box-shadow: 0 12px 40px rgba(37, 211, 102, 0.4);
+        }
+
+        /* ===== Back to Top ===== */
+        .back-top {
+            position: fixed;
+            bottom: 30px;
+            left: 50%;
+            transform: translateX(-50%) translateY(80px);
+            z-index: 999;
+            width: 48px;
+            height: 48px;
+            border-radius: 50%;
+            background: var(--primary);
+            color: var(--white);
+            border: none;
+            font-size: 1.2rem;
+            cursor: pointer;
+            box-shadow: var(--shadow);
+            transition: all 0.4s;
+            opacity: 0;
+            visibility: hidden;
+        }
+        .back-top.visible {
+            opacity: 1;
+            visibility: visible;
+            transform: translateX(-50%) translateY(0);
+        }
+        .back-top:hover {
+            background: var(--primary-light);
+            transform: translateX(-50%) translateY(-4px);
+        }
+
+        /* ===== Custom Cursor ===== */
+        .custom-cursor {
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            border: 2px solid var(--primary);
+            position: fixed;
+            pointer-events: none;
+            z-index: 9999;
+            transition: transform 0.15s, width 0.2s, height 0.2s, background 0.2s;
+            transform: translate(-50%, -50%);
+            background: rgba(155, 29, 32, 0.05);
+            display: none;
+        }
+        .custom-cursor.hover {
+            width: 56px;
+            height: 56px;
+            background: rgba(155, 29, 32, 0.15);
+            border-color: var(--primary-light);
+        }
+
+        /* ===== Responsive ===== */
+        @media (max-width: 1024px) {
+            .restaurant-grid {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+            .reservation-grid {
+                grid-template-columns: 1fr;
+            }
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+            .footer-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+            .gallery-masonry .gallery-item:nth-child(3n+1) {
+                grid-row: span 1;
+                aspect-ratio: 1;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .nav-links {
+                position: fixed;
+                top: 0;
+                left: 0;
+                width: 100%;
+                height: 100vh;
+                background: rgba(155, 29, 32, 0.98);
+                backdrop-filter: blur(30px);
+                flex-direction: column;
+                justify-content: center;
+                gap: 28px;
+                transform: translateX(100%);
+                transition: transform 0.5s cubic-bezier(0.23, 1, 0.32, 1);
+                padding: 40px;
+            }
+            .nav-links.open {
+                transform: translateX(0);
+            }
+            .nav-links a {
+                font-size: 1.2rem;
+                color: var(--white) !important;
+            }
+            .nav-links a::after {
+                display: none;
+            }
+            .nav-cta .btn {
+                background: var(--gold);
+                color: var(--white) !important;
+            }
+            .nav-toggle {
+                display: flex;
+            }
+            .navbar.scrolled .nav-toggle span {
+                background: var(--charcoal);
+            }
+            [data-theme="dark"] .navbar.scrolled .nav-toggle span {
+                background: var(--white);
+            }
+            .nav-links .theme-toggle {
+                color: var(--white) !important;
+            }
+
+            .hero h1 {
+                font-size: 2.4rem;
+            }
+            .hero-buttons .btn {
+                width: 100%;
+                justify-content: center;
+            }
+
+            .room-grid {
+                grid-template-columns: 1fr;
+            }
+            .restaurant-specials {
+                grid-template-columns: 1fr;
+            }
+            .events-grid {
+                grid-template-columns: 1fr;
+            }
+            .exp-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+            .booking-form .form-row {
+                grid-template-columns: 1fr;
+            }
+            .footer-grid {
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
+            .footer-bottom {
+                flex-direction: column;
+                gap: 12px;
+                text-align: center;
+            }
+            .floating-booking {
+                right: 16px;
+                bottom: 16px;
+            }
+            .floating-booking .btn {
+                padding: 10px 18px;
+                font-size: 0.8rem;
+            }
+            .whatsapp-float {
+                width: 48px;
+                height: 48px;
+                font-size: 1.6rem;
+                bottom: 80px;
+                left: 16px;
+            }
+            .gallery-masonry {
+                grid-template-columns: 1fr 1fr;
+                gap: 12px;
+            }
+            .reviews-grid {
+                grid-template-columns: 1fr;
+            }
+            .why-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+            .contact-details .contact-item {
+                padding: 12px 16px;
+            }
+            .reservation-form {
+                padding: 24px;
+            }
+            .booking-form {
+                padding: 24px;
+            }
+            .section-title {
+                font-size: 2rem;
+            }
+            section {
+                padding: 60px 0;
+            }
+            .custom-cursor {
+                display: none !important;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .exp-grid {
+                grid-template-columns: 1fr;
+            }
+            .gallery-masonry {
+                grid-template-columns: 1fr 1fr;
+            }
+            .why-grid {
+                grid-template-columns: 1fr;
+            }
+            .room-card-body {
+                padding: 20px;
+            }
+            .hero h1 {
+                font-size: 2rem;
+            }
+            .hero-badge {
+                font-size: 0.6rem;
+                padding: 6px 16px;
+            }
+        }
+
+        /* ===== Utility Animations ===== */
+        .reveal {
+            opacity: 0;
+            transform: translateY(40px);
+            transition: opacity 0.8s ease, transform 0.8s ease;
+        }
+        .reveal.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* ===== Glassmorphism ===== */
+        .glass {
+            background: var(--glass-bg);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid var(--glass-border);
+        }
+
+        /* ===== Section dividers ===== */
+        .section-divider {
+            width: 60px;
+            height: 3px;
+            background: var(--primary);
+            margin: 0 auto 16px;
+            border-radius: 10px;
+        }
+
+        /* Smooth page transitions */
+        .page-transition {
+            animation: pageFade 0.6s ease forwards;
+        }
+        @keyframes pageFade {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ===== LOADING SCREEN ===== -->
+    <div id="loader" aria-hidden="true">
+        <div class="loader-spinner"></div>
+        <div class="loader-text">Red Buffalo House</div>
+    </div>
+
+    <!-- ===== CUSTOM CURSOR ===== -->
+    <div class="custom-cursor" id="customCursor" aria-hidden="true"></div>
+
+    <!-- ===== NAVIGATION ===== -->
+    <nav class="navbar" id="navbar" role="navigation" aria-label="Main navigation">
+        <div class="container">
+            <a href="#" class="nav-logo">
+                <span>Red Buffalo</span>
+                <span class="house">House</span>
+                <span class="tagline">Eat. Drink. Sleep.</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#accommodation">Accommodation</a></li>
+                <li><a href="#restaurant">Restaurant</a></li>
+                <li><a href="#events">Events</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#experiences">Experiences</a></li>
+                <li><a href="#blog">Blog</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li class="nav-cta">
+                    <a href="#booking" class="btn btn-primary btn-sm">Book Now</a>
+                </li>
+                <li>
+                    <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                </li>
+            </ul>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="home">
+        <video class="hero-video" autoplay muted loop playsinline poster="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1920' height='1080' viewBox='0 0 1920 1080'%3E%3Crect fill='%239B1D20'/%3E%3C/svg%3E">
+            <source src="https://cdn.pixabay.com/video/2023/06/26/169335-841692318_large.mp4" type="video/mp4" />
+        </video>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="hero-badge">✦ Kenya's Finest</div>
+            <h1>Experience Comfort, <span>Nature</span> &amp; Exceptional Hospitality</h1>
+            <p>Luxury Accommodation • Fine Dining • Events • Conferences • Relaxation</p>
+            <div class="hero-buttons">
+                <a href="#booking" class="btn btn-primary"><i class="fas fa-calendar-check"></i> Book Your Stay</a>
+                <a href="#reservation" class="btn btn-secondary"><i class="fas fa-utensils"></i> Reserve a Table</a>
+                <a href="#events" class="btn btn-secondary"><i class="fas fa-calendar-plus"></i> Plan an Event</a>
+            </div>
+        </div>
+        <div class="scroll-indicator" aria-hidden="true">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- ===== ACCOMMODATION ===== -->
+    <section class="accommodation" id="accommodation">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-label">Luxury Stays</span>
+                <h2 class="section-title">Our <span>Rooms</span> &amp; Suites</h2>
+                <div class="section-divider"></div>
+                <p class="section-subtitle">Each room is thoughtfully designed with authentic African elegance, modern comfort, and breathtaking views.</p>
+            </div>
+            <div class="room-grid">
+                <!-- Room 1 -->
+                <div class="room-card reveal">
+                    <div class="room-card-image">
+                        <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=600&h=400&fit=crop" alt="Luxury Suite" loading="lazy" />
+                        <span class="room-card-badge">Best Seller</span>
+                    </div>
+                    <div class="room-card-body">
+                        <h3>Savannah Suite</h3>
+                        <div class="room-meta">
+                            <span><i class="fas fa-user"></i> 2 Adults</span>
+                            <span><i class="fas fa-bed"></i> King</span>
+                            <span><i class="fas fa-expand"></i> 65 m²</span>
+                        </div>
+                        <p>Overlooking the lush gardens, this suite offers a private terrace, rainfall shower, and handcrafted furniture.</p>
+                        <div class="room-amenities">
+                            <span><i class="fas fa-check-circle"></i> Free WiFi</span>
+                            <span><i class="fas fa-check-circle"></i> Mini Bar</span>
+                            <span><i class="fas fa-check-circle"></i> Air Conditioning</span>
+                            <span><i class="fas fa-check-circle"></i> Safe</span>
+                            <span><i class="fas fa-check-circle"></i> Smart TV</span>
+                        </div>
+                        <a href="#booking" class="btn btn-primary btn-sm">Book Now</a>
+                        <button class="virtual-tour" onclick="alert('360° Virtual Tour coming soon!')"><i class="fas fa-vr-cardboard"></i> 360° Virtual Tour</button>
+                    </div>
+                </div>
+                <!-- Room 2 -->
+                <div class="room-card reveal">
+                    <div class="room-card-image">
+                        <img src="https://images.unsplash.com/photo-1618773928121-c32242e63f39?w=600&h=400&fit=crop" alt="Deluxe Room" loading="lazy" />
+                        <span class="room-card-badge">Popular</span>
+                    </div>
+                    <div class="room-card-body">
+                        <h3>Acacia Deluxe</h3>
+                        <div class="room-meta">
+                            <span><i class="fas fa-user"></i> 2 Adults</span>
+                            <span><i class="fas fa-bed"></i> Queen</span>
+                            <span><i class="fas fa-expand"></i> 48 m²</span>
+                        </div>
+                        <p>Warm earth tones, handwoven textiles, and a private balcony with panoramic garden views.</p>
+                        <div class="room-amenities">
+                            <span><i class="fas fa-check-circle"></i> Free WiFi</span>
+                            <span><i class="fas fa-check-circle"></i> Mini Bar</span>
+                            <span><i class="fas fa-check-circle"></i> Air Conditioning</span>
+                            <span><i class="fas fa-check-circle"></i> Safe</span>
+                        </div>
+                        <a href="#booking" class="btn btn-primary btn-sm">Book Now</a>
+                        <button class="virtual-tour" onclick="alert('360° Virtual Tour coming soon!')"><i class="fas fa-vr-cardboard"></i> 360° Virtual Tour</button>
+                    </div>
+                </div>
+                <!-- Room 3 -->
+                <div class="room-card reveal">
+                    <div class="room-card-image">
+                        <img src="https://images.unsplash.com/photo-1595576508898-0ad5c879a061?w=600&h=400&fit=crop" alt="Family Room" loading="lazy" />
+                        <span class="room-card-badge">Family</span>
+                    </div>
+                    <div class="room-card-body">
+                        <h3>Family Haven</h3>
+                        <div class="room-meta">
+                            <span><i class="fas fa-user"></i> 4 Adults</span>
+                            <span><i class="fas fa-bed"></i> 2 Queens</span>
+                            <span><i class="fas fa-expand"></i> 80 m²</span>
+                        </div>
+                        <p>Spacious interconnecting rooms with a children's play area, perfect for family getaways.</p>
+                        <div class="room-amenities">
+                            <span><i class="fas fa-check-circle"></i> Free WiFi</span>
+                            <span><i class="fas fa-check-circle"></i> Kitchenette</span>
+                            <span><i class="fas fa-check-circle"></i> Air Conditioning</span>
+                            <span><i class="fas fa-check-circle"></i> Safe</span>
+                            <span><i class="fas fa-check-circle"></i> Smart TV</span>
+                        </div>
+                        <a href="#booking" class="btn btn-primary btn-sm">Book Now</a>
+                        <button class="virtual-tour" onclick="alert('360° Virtual Tour coming soon!')"><i class="fas fa-vr-cardboard"></i> 360° Virtual Tour</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== RESTAURANT ===== -->
+    <section class="restaurant" id="restaurant">
+        <div class="container">
+            <div class="restaurant-grid">
+                <div class="restaurant-image reveal">
+                    <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&h=500&fit=crop" alt="Restaurant dining" loading="lazy" />
+                    <button class="play-btn" onclick="alert('Watch our culinary story video!')" aria-label="Play video"><i class="fas fa-play"></i></button>
+                </div>
+                <div class="restaurant-info reveal">
+                    <span class="section-label">Culinary Excellence</span>
+                    <h2>Dining at <span>Red Buffalo</span></h2>
+                    <p>Experience a fusion of authentic African flavors and international cuisine, crafted by our award-winning chefs using the freshest local ingredients.</p>
+                    <div class="restaurant-specials">
+                        <div class="special-item">
+                            <i class="fas fa-mug-saucer"></i>
+                            <div><strong>Breakfast</strong> 7:00 – 10:30</div>
+                        </div>
+                        <div class="special-item">
+                            <i class="fas fa-utensils"></i>
+                            <div><strong>Lunch</strong> 12:00 – 15:00</div>
+                        </div>
+                        <div class="special-item">
+                            <i class="fas fa-wine-glass"></i>
+                            <div><strong>Dinner</strong> 18:30 – 22:30</div>
+                        </div>
+                        <div class="special-item">
+                            <i class="fas fa-cocktail"></i>
+                            <div><strong>Cocktails</strong> All Day</div>
+                        </div>
+                    </div>
+                    <div class="restaurant-buttons">
+                        <a href="#reservation" class="btn btn-primary"><i class="fas fa-calendar-check"></i> Reserve a Table</a>
+                        <a href="#" class="btn btn-gold-outline" onclick="alert('Digital menu coming soon!')"><i class="fas fa-book-open"></i> View Menu</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== EVENTS ===== -->
+    <section class="events" id="events">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-label">Celebrate with Us</span>
+                <h2 class="section-title">Weddings &amp; <span>Events</span></h2>
+                <div class="section-divider"></div>
+                <p class="section-subtitle">From intimate weddings to corporate conferences, our venues offer elegance, flexibility, and impeccable service.</p>
+            </div>
+            <div class="events-grid">
+                <div class="event-card reveal">
+                    <div class="event-card-image">
+                        <img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=600&h=400&fit=crop" alt="Wedding" loading="lazy" />
+                    </div>
+                    <div class="event-card-body">
+                        <h3>Wedding Packages</h3>
+                        <div class="event-meta"><i class="fas fa-users"></i> Up to 200 guests</div>
+                        <p>Say "I do" in our garden ceremony or elegant indoor hall, with bespoke catering and décor.</p>
+                        <span class="capacity">Indoor &amp; Outdoor</span>
+                        <div style="margin-top:14px;"><a href="#contact" class="btn btn-primary btn-sm">Request Quote</a></div>
+                    </div>
+                </div>
+                <div class="event-card reveal">
+                    <div class="event-card-image">
+                        <img src="https://images.unsplash.com/photo-1511578314322-379afb476865?w=600&h=400&fit=crop" alt="Conference" loading="lazy" />
+                    </div>
+                    <div class="event-card-body">
+                        <h3>Corporate Meetings</h3>
+                        <div class="event-meta"><i class="fas fa-users"></i> Up to 100 guests</div>
+                        <p>Fully equipped conference rooms with AV technology, high-speed WiFi, and catering options.</p>
+                        <span class="capacity">Boardroom &amp; Theatre</span>
+                        <div style="margin-top:14px;"><a href="#contact" class="btn btn-primary btn-sm">Request Quote</a></div>
+                    </div>
+                </div>
+                <div class="event-card reveal">
+                    <div class="event-card-image">
+                        <img src="https://images.unsplash.com/photo-1530023367847-a683933f4172?w=600&h=400&fit=crop" alt="Private Dining" loading="lazy" />
+                    </div>
+                    <div class="event-card-body">
+                        <h3>Private Dining</h3>
+                        <div class="event-meta"><i class="fas fa-users"></i> Up to 30 guests</div>
+                        <p>Intimate chef's table experiences and private dining rooms for birthdays and celebrations.</p>
+                        <span class="capacity">Custom Menus</span>
+                        <div style="margin-top:14px;"><a href="#contact" class="btn btn-primary btn-sm">Request Quote</a></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== EXPERIENCES ===== -->
+    <section class="experiences" id="experiences">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-label">Discover</span>
+                <h2 class="section-title">Unforgettable <span>Experiences</span></h2>
+                <div class="section-divider"></div>
+                <p class="section-subtitle">Immerse yourself in the beauty of Kenya with curated activities for every traveler.</p>
+            </div>
+            <div class="exp-grid">
+                <div class="exp-card reveal">
+                    <div class="exp-icon"><i class="fas fa-tree"></i></div>
+                    <h3>Nature Walks</h3>
+                    <p>Guided walks through pristine landscapes, spotting native birds and wildlife.</p>
+                </div>
+                <div class="exp-card reveal">
+                    <div class="exp-icon"><i class="fas fa-fire"></i></div>
+                    <h3>Bonfire Nights</h3>
+                    <p>Cozy evenings under the stars with storytelling, music, and roasted marshmallows.</p>
+                </div>
+                <div class="exp-card reveal">
+                    <div class="exp-icon"><i class="fas fa-child"></i></div>
+                    <h3>Family Activities</h3>
+                    <p>Kid-friendly adventures, nature crafts, and family game nights.</p>
+                </div>
+                <div class="exp-card reveal">
+                    <div class="exp-icon"><i class="fas fa-briefcase"></i></div>
+                    <h3>Business Retreats</h3>
+                    <p>Productive offsites with team-building, meeting facilities, and serene surroundings.</p>
+                </div>
+                <div class="exp-card reveal">
+                    <div class="exp-icon"><i class="fas fa-camera"></i></div>
+                    <h3>Photography Spots</h3>
+                    <p>Capture stunning sunrise, sunset, and wildlife moments at iconic locations.</p>
+                </div>
+                <div class="exp-card reveal">
+                    <div class="exp-icon"><i class="fas fa-map-pin"></i></div>
+                    <h3>Local Attractions</h3>
+                    <p>Explore nearby cultural sites, markets, and national parks with expert guides.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== GALLERY ===== -->
+    <section class="gallery" id="gallery">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-label">Visual Story</span>
+                <h2 class="section-title">Our <span>Gallery</span></h2>
+                <div class="section-divider"></div>
+                <p class="section-subtitle">A glimpse into the beauty, elegance, and soul of Red Buffalo House.</p>
+            </div>
+            <div class="gallery-filters" id="galleryFilters">
+                <button class="active" data-filter="all">All</button>
+                <button data-filter="rooms">Rooms</button>
+                <button data-filter="restaurant">Restaurant</button>
+                <button data-filter="events">Events</button>
+                <button data-filter="gardens">Gardens</button>
+                <button data-filter="pool">Pool</button>
+            </div>
+            <div class="gallery-masonry" id="galleryMasonry">
+                <div class="gallery-item" data-category="rooms"><img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=400&h=400&fit=crop" alt="Room" loading="lazy" /><div class="gallery-overlay"><i class="fas fa-search-plus"></i></div></div>
+                <div class="gallery-item" data-category="restaurant"><img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=400&h=400&fit=crop" alt="Restaurant" loading="lazy" /><div class="gallery-overlay"><i class="fas fa-search-plus"></i></div></div>
+                <div class="gallery-item" data-category="gardens"><img src="https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?w=400&h=400&fit=crop" alt="Gardens" loading="lazy" /><div class="gallery-overlay"><i class="fas fa-search-plus"></i></div></div>
+                <div class="gallery-item" data-category="events"><img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=400&h=400&fit=crop" alt="Event" loading="lazy" /><div class="gallery-overlay"><i class="fas fa-search-plus"></i></div></div>
+                <div class="gallery-item" data-category="pool"><img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=400&h=400&fit=crop" alt="Pool" loading="lazy" /><div class="gallery-overlay"><i class="fas fa-search-plus"></i></div></div>
+                <div class="gallery-item" data-category="restaurant"><img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=400&h=400&fit=crop" alt="Food" loading="lazy" /><div class="gallery-overlay"><i class="fas fa-search-plus"></i></div></div>
+                <div class="gallery-item" data-category="gardens"><img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=400&h=400&fit=crop" alt="Nature" loading="lazy" /><div class="gallery-overlay"><i class="fas fa-search-plus"></i></div></div>
+                <div class="gallery-item" data-category="rooms"><img src="https://images.unsplash.com/photo-1618773928121-c32242e63f39?w=400&h=400&fit=crop" alt="Suite" loading="lazy" /><div class="gallery-overlay"><i class="fas fa-search-plus"></i></div></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== REVIEWS ===== -->
+    <section class="reviews" id="reviews">
+        <div class="container">
+            <div class="reviews-header reveal">
+                <div>
+                    <span class="section-label">Testimonials</span>
+                    <h2 class="section-title" style="margin-bottom:0;">What Our <span>Guests Say</span></h2>
+                </div>
+                <div class="rating-badge">
+                    <span class="rating-number">4.9</span>
+                    <div>
+                        <div class="rating-stars">★★★★★</div>
+                        <div style="font-size:0.85rem;color:var(--warm-brown);">Based on 247 reviews</div>
+                    </div>
+                </div>
+            </div>
+            <div class="reviews-grid">
+                <div class="review-card reveal">
+                    <div class="review-stars">★★★★★</div>
+                    <blockquote>"An absolute paradise! The service, the food, the views — everything exceeded our expectations. We'll definitely be back."</blockquote>
+                    <div class="review-author">
+                        <img src="https://ui-avatars.com/api/?name=Sarah+M&background=9B1D20&color=fff&size=44" alt="Sarah M" loading="lazy" />
+                        <div><div class="name">Sarah M.</div><div class="source">Google Reviews</div></div>
+                    </div>
+                </div>
+                <div class="review-card reveal">
+                    <div class="review-stars">★★★★★</div>
+                    <blockquote>"The perfect blend of luxury and authenticity. Our corporate retreat was a huge success thanks to the incredible team at Red Buffalo."</blockquote>
+                    <div class="review-author">
+                        <img src="https://ui-avatars.com/api/?name=James+K&background=9B1D20&color=fff&size=44" alt="James K" loading="lazy" />
+                        <div><div class="name">James K.</div><div class="source">Google Reviews</div></div>
+                    </div>
+                </div>
+                <div class="review-card reveal">
+                    <div class="review-stars">★★★★★</div>
+                    <blockquote>"We had our dream wedding here and it was nothing short of magical. The gardens, the food, the attention to detail — perfection."</blockquote>
+                    <div class="review-author">
+                        <img src="https://ui-avatars.com/api/?name=Amanda+R&background=9B1D20&color=fff&size=44" alt="Amanda R" loading="lazy" />
+                        <div><div class="name">Amanda R.</div><div class="source">Google Reviews</div></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== WHY CHOOSE ===== -->
+    <section class="why-choose" id="why-choose">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-label">Why Us</span>
+                <h2 class="section-title">The <span>Red Buffalo</span> Difference</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="why-grid">
+                <div class="why-item reveal"><i class="fas fa-location-dot"></i><h4>Prime Location</h4></div>
+                <div class="why-item reveal"><i class="fas fa-hands"></i><h4>Exceptional Hospitality</h4></div>
+                <div class="why-item reveal"><i class="fas fa-bed"></i><h4>Luxury Rooms</h4></div>
+                <div class="why-item reveal"><i class="fas fa-utensils"></i><h4>Excellent Cuisine</h4></div>
+                <div class="why-item reveal"><i class="fas fa-building"></i><h4>Conference Facilities</h4></div>
+                <div class="why-item reveal"><i class="fas fa-leaf"></i><h4>Nature Setting</h4></div>
+                <div class="why-item reveal"><i class="fas fa-shield"></i><h4>Safe Parking</h4></div>
+                <div class="why-item reveal"><i class="fas fa-wifi"></i><h4>Free WiFi</h4></div>
+                <div class="why-item reveal"><i class="fas fa-child"></i><h4>Family Friendly</h4></div>
+                <div class="why-item reveal"><i class="fas fa-briefcase"></i><h4>Business Friendly</h4></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== BOOKING ENGINE ===== -->
+    <section class="booking-engine" id="booking">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-label" style="color:var(--gold);">Book Now</span>
+                <h2 class="section-title" style="color:var(--white);">Plan Your <span style="color:var(--gold);">Stay</span></h2>
+                <div class="section-divider" style="background:var(--gold);"></div>
+                <p class="section-subtitle" style="color:rgba(255,255,255,0.7);">Check availability, select your room, and book securely in minutes.</p>
+            </div>
+            <div class="booking-form reveal">
+                <form onsubmit="alert('Booking confirmed! We\'ll send you a confirmation email and WhatsApp message.'); return false;">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label><i class="fas fa-calendar-day"></i> Check-in</label>
+                            <input type="date" required />
+                        </div>
+                        <div class="form-group">
+                            <label><i class="fas fa-calendar-day"></i> Check-out</label>
+                            <input type="date" required />
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label><i class="fas fa-user"></i> Guests</label>
+                            <select>
+                                <option>1 Adult</option>
+                                <option selected>2 Adults</option>
+                                <option>3 Adults</option>
+                                <option>4 Adults</option>
+                                <option>2 Adults + 1 Child</option>
+                                <option>2 Adults + 2 Children</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label><i class="fas fa-door-open"></i> Room</label>
+                            <select>
+                                <option>Savannah Suite</option>
+                                <option>Acacia Deluxe</option>
+                                <option>Family Haven</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label><i class="fas fa-ticket"></i> Promo Code</label>
+                        <input type="text" placeholder="Enter promo code (optional)" />
+                    </div>
+                    <button type="submit" class="btn btn-primary"><i class="fas fa-lock"></i> Check Availability &amp; Book</button>
+                    <div style="text-align:center;margin-top:16px;font-size:0.8rem;color:rgba(255,255,255,0.4);">
+                        <i class="fas fa-credit-card"></i> Secure payments: M-Pesa, Visa, Mastercard
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== RESTAURANT RESERVATION ===== -->
+    <section class="reservation" id="reservation">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-label">Dine With Us</span>
+                <h2 class="section-title">Reserve a <span>Table</span></h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="reservation-grid">
+                <div class="reservation-form reveal">
+                    <form onsubmit="alert('Table reserved! You\'ll receive an instant confirmation.'); return false;">
+                        <div class="form-group">
+                            <label>Date</label>
+                            <input type="date" required />
+                        </div>
+                        <div class="form-group">
+                            <label>Time</label>
+                            <select>
+                                <option>12:00</option>
+                                <option>12:30</option>
+                                <option>13:00</option>
+                                <option>18:30</option>
+                                <option>19:00</option>
+                                <option>19:30</option>
+                                <option>20:00</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>Guests</label>
+                            <select>
+                                <option>1</option>
+                                <option selected>2</option>
+                                <option>3</option>
+                                <option>4</option>
+                                <option>5</option>
+                                <option>6+</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>Special Requests</label>
+                            <textarea placeholder="Dietary requirements, occasion, seating preference…"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary"><i class="fas fa-check-circle"></i> Reserve Now</button>
+                    </form>
+                </div>
+                <div class="reservation-info reveal">
+                    <h3>Dining <span style="color:var(--primary);">Hours</span></h3>
+                    <ul>
+                        <li><i class="fas fa-mug-saucer"></i> Breakfast: 7:00 – 10:30</li>
+                        <li><i class="fas fa-utensils"></i> Lunch: 12:00 – 15:00</li>
+                        <li><i class="fas fa-wine-glass"></i> Dinner: 18:30 – 22:30</li>
+                        <li><i class="fas fa-cocktail"></i> Bar &amp; Lounge: 11:00 – 23:00</li>
+                        <li><i class="fas fa-tree"></i> Outdoor Dining: Weather permitting</li>
+                    </ul>
+                    <div style="margin-top:24px;padding:20px;background:var(--white);border-radius:var(--radius-sm);box-shadow:var(--shadow-sm);">
+                        <p style="color:var(--warm-brown);font-size:0.95rem;"><i class="fas fa-chef" style="color:var(--primary);margin-right:10px;"></i> <strong>Chef's Story:</strong> Our head chef, a graduate of Le Cordon Bleu, brings a passion for blending African ingredients with global techniques.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CONFERENCE / EVENTS BOOKING ===== -->
+    <section class="conference" id="conference">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-label">Plan Your Event</span>
+                <h2 class="section-title">Conferences &amp; <span>Celebrations</span></h2>
+                <div class="section-divider"></div>
+                <p class="section-subtitle">From board meetings to grand weddings, we have the space and expertise to make your event unforgettable.</p>
+            </div>
+            <div class="conf-grid">
+                <div class="conf-card reveal">
+                    <i class="fas fa-people-group"></i>
+                    <h3>Corporate Events</h3>
+                    <p>Fully equipped conference rooms, breakout spaces, and team-building activities.</p>
+                    <div style="margin-top:14px;"><a href="#contact" class="btn btn-primary btn-sm">Request Quote</a></div>
+                </div>
+                <div class="conf-card reveal">
+                    <i class="fas fa-ring"></i>
+                    <h3>Weddings</h3>
+                    <p>Elegant indoor and outdoor venues, bespoke catering, and dedicated wedding coordinators.</p>
+                    <div style="margin-top:14px;"><a href="#contact" class="btn btn-primary btn-sm">Request Quote</a></div>
+                </div>
+                <div class="conf-card reveal">
+                    <i class="fas fa-birthday-cake"></i>
+                    <h3>Private Parties</h3>
+                    <p>Birthdays, anniversaries, and graduations — celebrate with style and personalized service.</p>
+                    <div style="margin-top:14px;"><a href="#contact" class="btn btn-primary btn-sm">Request Quote</a></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== BLOG ===== -->
+    <section class="blog" id="blog">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-label">Stories &amp; Insights</span>
+                <h2 class="section-title">From Our <span>Blog</span></h2>
+                <div class="section-divider"></div>
+                <p class="section-subtitle">Travel tips, wedding inspiration, culinary stories, and news from Red Buffalo House.</p>
+            </div>
+            <div class="blog-grid">
+                <div class="blog-card reveal">
+                    <div class="blog-card-image">
+                        <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=600&h=400&fit=crop" alt="Travel tips" loading="lazy" />
+                    </div>
+                    <div class="blog-card-body">
+                        <div class="blog-meta">Travel • 5 min read</div>
+                        <h3>Top 10 Things to Do in Nairobi</h3>
+                        <p>From wildlife safaris to vibrant markets, discover the best experiences in Kenya's capital.</p>
+                        <a href="#" class="btn btn-outline btn-sm" onclick="alert('Full article coming soon!');">Read More</a>
+                    </div>
+                </div>
+                <div class="blog-card reveal">
+                    <div class="blog-card-image">
+                        <img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=600&h=400&fit=crop" alt="Wedding" loading="lazy" />
+                    </div>
+                    <div class="blog-card-body">
+                        <div class="blog-meta">Weddings • 7 min read</div>
+                        <h3>Planning Your Dream Wedding in Kenya</h3>
+                        <p>Expert tips on venues, catering, décor, and making your special day truly magical.</p>
+                        <a href="#" class="btn btn-outline btn-sm" onclick="alert('Full article coming soon!');">Read More</a>
+                    </div>
+                </div>
+                <div class="blog-card reveal">
+                    <div class="blog-card-image">
+                        <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=600&h=400&fit=crop" alt="Culinary" loading="lazy" />
+                    </div>
+                    <div class="blog-card-body">
+                        <div class="blog-meta">Food • 4 min read</div>
+                        <h3>A Taste of Kenya: Our Signature Dishes</h3>
+                        <p>Explore the flavors, ingredients, and stories behind our most beloved menu items.</p>
+                        <a href="#" class="btn btn-outline btn-sm" onclick="alert('Full article coming soon!');">Read More</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FAQ ===== -->
+    <section class="faq" id="faq">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-label">Questions?</span>
+                <h2 class="section-title">Frequently Asked <span>Questions</span></h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="faq-list reveal">
+                <div class="faq-item active">
+                    <button class="faq-question" aria-expanded="true">
+                        What are the check-in and check-out times?
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">Check-in is from 2:00 PM, and check-out is by 11:00 AM. Early check-in and late check-out can be arranged upon request.</div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        Do you offer airport transfers?
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">Yes, we offer private airport transfers to and from Jomo Kenyatta International Airport. Please provide your flight details when booking.</div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        Is the hotel family-friendly?
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">Absolutely! We welcome families and offer interconnecting rooms, children's menus, and family-friendly activities.</div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        Do you cater to dietary restrictions?
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">Yes, our chefs accommodate vegetarian, vegan, gluten-free, and other dietary requirements. Please let us know in advance.</div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        Is there parking available?
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">We offer secure, complimentary on-site parking for all our guests.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-label">Get in Touch</span>
+                <h2 class="section-title">Contact <span>Us</span></h2>
+                <div class="section-divider"></div>
+                <p class="section-subtitle">We'd love to hear from you. Reach out for bookings, inquiries, or any assistance.</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-details reveal">
+                    <h3>Visit <span style="color:var(--primary);">Us</span></h3>
+                    <div class="contact-item">
+                        <i class="fas fa-location-dot"></i>
+                        <div><strong>Address</strong>Red Buffalo House, Nairobi, Kenya</div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div><strong>Call Us</strong><a href="tel:+254700123456">+254 700 123 456</a></div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fab fa-whatsapp"></i>
+                        <div><strong>WhatsApp</strong><a href="https://wa.me/254700123456">+254 700 123 456</a></div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div><strong>Email</strong><a href="mailto:info@redbuffalohouse.com">info@redbuffalohouse.com</a></div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-clock"></i>
+                        <div><strong>Working Hours</strong>Mon – Sun: 7:00 AM – 11:00 PM</div>
+                    </div>
+                    <div style="margin-top:12px;">
+                        <a href="#" class="btn btn-primary" onclick="alert('Live chat coming soon!');"><i class="fas fa-comment-dots"></i> Live Chat</a>
+                    </div>
+                </div>
+                <div class="contact-form reveal">
+                    <form onsubmit="alert('Thank you! We\'ll get back to you within 24 hours.'); return false;">
+                        <div class="form-group">
+                            <label>Full Name</label>
+                            <input type="text" placeholder="Your name" required />
+                        </div>
+                        <div class="form-group">
+                            <label>Email Address</label>
+                            <input type="email" placeholder="you@example.com" required />
+                        </div>
+                        <div class="form-group">
+                            <label>Phone Number</label>
+                            <input type="tel" placeholder="+254 ..." />
+                        </div>
+                        <div class="form-group">
+                            <label>Subject</label>
+                            <select>
+                                <option>Booking Inquiry</option>
+                                <option>Restaurant Reservation</option>
+                                <option>Event / Wedding</option>
+                                <option>Corporate / Conference</option>
+                                <option>General Inquiry</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>Message</label>
+                            <textarea placeholder="Tell us how we can help..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary"><i class="fas fa-paper-plane"></i> Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h3>Red <span>Buffalo</span></h3>
+                    <span class="tagline">Eat. Drink. Sleep.</span>
+                    <p>Experience comfort, nature &amp; exceptional hospitality in the heart of Kenya. A boutique destination for luxury stays, fine dining, and unforgettable events.</p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#accommodation">Accommodation</a></li>
+                        <li><a href="#restaurant">Restaurant</a></li>
+                        <li><a href="#events">Events</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#faq">FAQ</a></li>
+                        <li><a href="#" onclick="alert('Policies page coming soon!');">Privacy Policy</a></li>
+                        <li><a href="#" onclick="alert('Terms page coming soon!');">Terms &amp; Conditions</a></li>
+                        <li><a href="#" onclick="alert('Gift vouchers coming soon!');">Gift Vouchers</a></li>
+                    </ul>
+                </div>
+                <div class="footer-newsletter">
+                    <h4>Newsletter</h4>
+                    <p style="font-size:0.9rem;margin-bottom:12px;">Subscribe for exclusive offers, event news, and travel inspiration.</p>
+                    <form onsubmit="alert('Thank you for subscribing!'); return false;">
+                        <input type="email" placeholder="Your email address" required />
+                        <button type="submit" class="btn btn-primary btn-sm"><i class="fas fa-envelope"></i> Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>&copy; 2026 Red Buffalo House. All rights reserved.</span>
+                <span>
+                    <a href="#" onclick="alert('Privacy Policy');">Privacy</a> &bull;
+                    <a href="#" onclick="alert('Terms');">Terms</a> &bull;
+                    <a href="#" onclick="alert('Sitemap');">Sitemap</a>
+                </span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===== FLOATING ELEMENTS ===== -->
+    <div class="floating-booking">
+        <a href="#booking" class="btn"><i class="fas fa-calendar-check"></i> Book Now</a>
+    </div>
+
+    <a href="https://wa.me/254700123456" target="_blank" class="whatsapp-float" aria-label="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <button class="back-top" id="backTop" aria-label="Back to top"><i class="fas fa-chevron-up"></i></button>
+
+    <!-- ===== JAVASCRIPT ===== -->
+    <script>
+        // (Same as previous – kept for functionality)
+        window.addEventListener('load', function() {
+            const loader = document.getElementById('loader');
+            loader.classList.add('hidden');
+            document.body.style.overflow = 'auto';
+        });
+
+        const cursor = document.getElementById('customCursor');
+        let cursorVisible = false;
+        if (window.innerWidth > 768) {
+            document.addEventListener('mousemove', function(e) {
+                if (!cursorVisible) {
+                    cursor.style.display = 'block';
+                    cursorVisible = true;
+                }
+                cursor.style.left = e.clientX + 'px';
+                cursor.style.top = e.clientY + 'px';
+            });
+            document.querySelectorAll('a, button, .room-card, .event-card, .blog-card, .exp-card, .conf-card, .review-card')
+                .forEach(el => {
+                    el.addEventListener('mouseenter', () => cursor.classList.add('hover'));
+                    el.addEventListener('mouseleave', () => cursor.classList.remove('hover'));
+                });
+            document.addEventListener('mouseleave', () => {
+                cursor.style.display = 'none';
+                cursorVisible = false;
+            });
+        }
+
+        const navbar = document.getElementById('navbar');
+        const navToggle = document.getElementById('navToggle');
+        const navLinks = document.getElementById('navLinks');
+
+        window.addEventListener('scroll', function() {
+            if (window.scrollY > 80) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+
+        navToggle.addEventListener('click', function() {
+            const isOpen = navLinks.classList.toggle('open');
+            this.classList.toggle('active');
+            this.setAttribute('aria-expanded', isOpen);
+            document.body.style.overflow = isOpen ? 'hidden' : 'auto';
+        });
+
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', () => {
+                navLinks.classList.remove('open');
+                navToggle.classList.remove('active');
+                navToggle.setAttribute('aria-expanded', 'false');
+                document.body.style.overflow = 'auto';
+            });
+        });
+
+        const themeToggle = document.getElementById('themeToggle');
+        let darkMode = false;
+        themeToggle.addEventListener('click', function() {
+            darkMode = !darkMode;
+            document.documentElement.setAttribute('data-theme', darkMode ? 'dark' : 'light');
+            this.innerHTML = darkMode ? '<i class="fas fa-sun"></i>' : '<i class="fas fa-moon"></i>';
+            localStorage.setItem('theme', darkMode ? 'dark' : 'light');
+        });
+        const savedTheme = localStorage.getItem('theme');
+        if (savedTheme === 'dark') {
+            darkMode = true;
+            document.documentElement.setAttribute('data-theme', 'dark');
+            themeToggle.innerHTML = '<i class="fas fa-sun"></i>';
+        }
+
+        const revealElements = document.querySelectorAll('.reveal');
+        const revealObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, { threshold: 0.15, rootMargin: '0px 0px -50px 0px' });
+        revealElements.forEach(el => revealObserver.observe(el));
+
+        const backTop = document.getElementById('backTop');
+        window.addEventListener('scroll', function() {
+            if (window.scrollY > 500) {
+                backTop.classList.add('visible');
+            } else {
+                backTop.classList.remove('visible');
+            }
+        });
+        backTop.addEventListener('click', function() {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+
+        const filterButtons = document.querySelectorAll('#galleryFilters button');
+        const galleryItems = document.querySelectorAll('#galleryMasonry .gallery-item');
+        filterButtons.forEach(btn => {
+            btn.addEventListener('click', function() {
+                filterButtons.forEach(b => b.classList.remove('active'));
+                this.classList.add('active');
+                const filter = this.dataset.filter;
+                galleryItems.forEach(item => {
+                    const category = item.dataset.category;
+                    if (filter === 'all' || category === filter) {
+                        item.style.display = 'block';
+                        item.style.animation = 'fadeUp 0.5s ease forwards';
+                    } else {
+                        item.style.display = 'none';
+                    }
+                });
+            });
+        });
+
+        const faqItems = document.querySelectorAll('.faq-item');
+        faqItems.forEach(item => {
+            const question = item.querySelector('.faq-question');
+            question.addEventListener('click', function() {
+                const isActive = item.classList.contains('active');
+                faqItems.forEach(i => {
+                    i.classList.remove('active');
+                    i.querySelector('.faq-question').setAttribute('aria-expanded', 'false');
+                });
+                if (!isActive) {
+                    item.classList.add('active');
+                    item.querySelector('.faq-question').setAttribute('aria-expanded', 'true');
+                }
+            });
+        });
+
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                const target = document.querySelector(targetId);
+                if (target) {
+                    e.preventDefault();
+                    const offsetTop = target.getBoundingClientRect().top + window.pageYOffset - 80;
+                    window.scrollTo({ top: offsetTop, behavior: 'smooth' });
+                }
+            });
+        });
+
+        document.querySelector('.scroll-indicator')?.addEventListener('click', function() {
+            const target = document.querySelector('#accommodation');
+            if (target) {
+                const offsetTop = target.getBoundingClientRect().top + window.pageYOffset - 80;
+                window.scrollTo({ top: offsetTop, behavior: 'smooth' });
+            }
+        });
+
+        if ('IntersectionObserver' in window) {
+            const lazyImages = document.querySelectorAll('img[loading="lazy"]');
+            const imageObserver = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        const img = entry.target;
+                        img.src = img.dataset.src || img.src;
+                        imageObserver.unobserve(img);
+                    }
+                });
+            });
+            lazyImages.forEach(img => imageObserver.observe(img));
+        }
+
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape') {
+                if (navLinks.classList.contains('open')) {
+                    navLinks.classList.remove('open');
+                    navToggle.classList.remove('active');
+                    navToggle.setAttribute('aria-expanded', 'false');
+                    document.body.style.overflow = 'auto';
+                }
+            }
+        });
+
+        console.log('%c Red Buffalo House ', 'background:#9B1D20;color:#fff;font-size:20px;font-weight:bold;padding:12px 24px;border-radius:8px;');
+        console.log('%c Eat. Drink. Sleep. ', 'color:#9B1D20;font-size:14px;');
+    </script>
+
+</body>
+</html>
